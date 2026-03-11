@@ -1,0 +1,31 @@
+date,region,product,revenue,sales_rep
+2024-01-02,North,Laptop Air,15800,Alex Carter
+2024-01-03,South,Smartphone X,9400,Maria Gomez
+2024-01-04,East,Wireless Earbuds,4200,James Lee
+2024-01-05,West,Tablet Plus,7600,Sophia Chen
+2024-01-08,North,Monitor 27",5100,Alex Carter
+2024-01-09,South,Gaming Laptop Pro,18250,Maria Gomez
+2024-01-11,East,Laptop Air,13250,James Lee
+2024-01-12,West,Smartphone X,8700,Sophia Chen
+2024-01-15,North,Wireless Earbuds,3600,Liam Patel
+2024-01-18,South,Smartwatch Z,4100,Noah Brown
+2024-01-20,East,Tablet Plus,7200,Emma Davis
+2024-01-22,West,Laptop Air,16400,Olivia Smith
+2024-01-25,North,Smartwatch Z,3800,Liam Patel
+2024-01-27,South,Monitor 27",4900,Noah Brown
+2024-01-29,East,Smartphone X,9100,Emma Davis
+2024-02-01,West,Gaming Laptop Pro,19650,Olivia Smith
+2024-02-03,North,Tablet Plus,7400,Alex Carter
+2024-02-05,South,Wireless Earbuds,4300,Maria Gomez
+2024-02-07,East,Smartwatch Z,3900,James Lee
+2024-02-09,West,Monitor 27",5300,Sophia Chen
+2024-02-12,North,Gaming Laptop Pro,18800,Liam Patel
+2024-02-14,South,Laptop Air,14950,Noah Brown
+2024-02-16,East,Smartphone X,9600,Emma Davis
+2024-02-18,West,Wireless Earbuds,4500,Olivia Smith
+2024-02-21,North,Smartphone X,8800,Alex Carter
+2024-02-23,South,Tablet Plus,7100,Maria Gomez
+2024-02-25,East,Monitor 27",5200,James Lee
+2024-02-27,West,Laptop Air,17100,Sophia Chen
+2024-03-01,North,Smartwatch Z,4300,Liam Patel
+2024-03-03,South,Gaming Laptop Pro,20150,Noah Brown
